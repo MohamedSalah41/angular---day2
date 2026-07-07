@@ -1,0 +1,24 @@
+<div class="carousel">
+
+  @if (currentIndex === 1) {
+    <img src="{{ images[0] }}" class="carousel-image" />
+  }
+  @if (currentIndex === 2) {
+    <img src="{{ images[1] }}" class="carousel-image" />
+  }
+  @if (currentIndex === 3) {
+    <img src="{{ images[2] }}" class="carousel-image" />
+  }
+
+  <div class="dots">
+    <span class="dot" [class.active]="currentIndex === 1" (click)="goToImage(1)"></span>
+    <span class="dot" [class.active]="currentIndex === 2" (click)="goToImage(2)"></span>
+    <span class="dot" [class.active]="currentIndex === 3" (click)="goToImage(3)"></span>
+  </div>
+
+  <div class="carousel-controls">
+    <button class="btn-start" (click)="startAutoPlay()">Start</button>
+    <button class="btn-stop" (click)="stopAutoPlay()">Stop</button>
+  </div>
+
+</div>

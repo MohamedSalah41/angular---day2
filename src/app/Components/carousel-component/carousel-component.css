@@ -1,0 +1,28 @@
+.carousel {
+  width: 600px;
+  max-width: 100%;
+}
+
+.carousel-image {
+  width: 600px;
+  max-width: 100%;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  background-color: gray;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: black;
+}

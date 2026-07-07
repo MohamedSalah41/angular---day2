@@ -1,0 +1,43 @@
+<div class="task-input">
+  <h2>Add New Task</h2>
+
+  <input [(ngModel)]="title" type="text" placeholder="Task Title" />
+  <br>
+
+  <textarea [(ngModel)]="description" placeholder="Description"></textarea>
+  <br>
+
+  <label for="priority">Priority</label>
+  <br>
+
+  <select [(ngModel)]="priority" id="priority" name="priority">
+    <option value="" disabled>Select priority</option>
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+  <br>
+
+  <label for="date">Date</label>
+  <br>
+  <input [(ngModel)]="dueDate" type="date" />
+  <br>
+
+  <label for="category">Category</label>
+  <br>
+
+  <select [(ngModel)]="category" id="category" name="category">
+    <option value="" disabled>Select category</option>
+    <option value="work">Work</option>
+    <option value="personal">Personal</option>
+    <option value="study">Study</option>
+  </select>
+  <br>
+
+  <label for="tags">Tags</label>
+  <br>
+  <input [(ngModel)]="tags" type="text" placeholder="Tags, Separated by ','" />
+  <br>
+
+  <button (click)="logTask()">Add Task</button>
+</div>
